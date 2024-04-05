@@ -16,11 +16,11 @@ The following table describes the harmonized schema for all analytical lenses. I
 | analytical_lens          | none                                                 | varchar   | yes  | not in original data model |
 | event_after_date         | event_after-date                                     | varchar   | yes  | factoid lists       |
 | event_before_date        | event_before-date                                    | varchar   | yes  | factoid lists       |
-| event_editorial_comment  | editorial_comment                                    | varchar   | yes  | factoid lists       |
+| event_editorial_comment  | comment                                    | varchar   | yes  | factoid lists       |
 | event_end                | event_end                                            | varchar   | yes  | factoid lists       |
-| event_historiographical_comment | historiographical_comment                  | varchar   | yes  | factoid lists       |
-| event_source             | place_source, source                                | varchar   | yes  | factoid lists       |
-| event_source_criticism   | source_criticism                                     | varchar   | yes  | factoid lists       |
+| event_historiographical_comment | info_dump                  | varchar   | yes  | factoid lists       |
+| event_source             | source                                | varchar   | yes  | factoid lists       |
+| event_source_criticism   | additional_info                                     | varchar   | yes  | factoid lists       |
 | event_source_quotations  | source_quotations                                   | varchar   | yes  | factoid lists       |
 | event_start              | event_start                                          | varchar   | yes  | factoid lists       |
 | event_type               | event_type                                           | varchar   | no   | factoid lists       |
@@ -56,7 +56,7 @@ The following table describes the harmonized schema for all analytical lenses. I
 | place_google_longitude   | place_google_longitude                               | varchar   | no   |  places list       |
 | place_region_1           | region_1                                             | varchar   | yes   | places list      |
 | place_region_2           | region_2                                             | varchar   | yes  | places list       |
-| place_source             | place_source, source                                | varchar   | yes  | places list       |
+| place_source             | Source                                | varchar   | yes  | places list       |
 | place_suffix             | suffix                                               | varchar   | yes  | places list       |
 
 
