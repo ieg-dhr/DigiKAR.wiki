@@ -1,1 +1,1 @@
-The person_name column is a normalised person name used in the factoid lists and the separate person names list. It is also used as the shared column when merging factoid dataframes with the person names dataframes to add person IDs to events.
+The person_name column is a normalised person name used in the factoid lists and the separate person names list. It is often a more concise version of the name in modern spelling that we also use for labels in visualisations.
