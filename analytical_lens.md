@@ -1,1 +1,3 @@
-The "analytical lens" is a project-defined focus and reflects the historiography context in which the data were initially collected. 
+The "analytical lens" is a project-defined focus and reflects the research context in which the data were initially collected. 
+
+To get a better idea of the different types of ecclesiastical, academic, and political agents active in Electoral Mainz between the 16th and 18th centuries, our historians have manually collected biographic data relating to the Mainz government in the Eastern German exclave of Erfurt, Mainz officials represented at imperial institutions such as Reichstag (Imperial Diet), Reichshofrat and Reichskammergericht, and the organisation of the electoral court in Mainz itself. In addition, we have used XML data (harvested via API) and OCR technology to semi-automatically gather information on professors and students active at the early modern university of Mainz.
