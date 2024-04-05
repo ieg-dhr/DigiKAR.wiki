@@ -11,7 +11,7 @@ Not all data columns used in these three types of files were also necessary for 
 
 The following table describes the harmonized schema for all analytical lenses. It is used to create a database for eventually deriving visualisations.
 
-| New Column Name          | Current Name/s                                       | Data Type | Null | File Origin         |
+| New Column Name          | Former Column Name                                      | Data Type | Null | File Origin         |
 | ------------------------ | ---------------------------------------------------- | --------- | ---- | ------------------- |
 | analytical_lens          | none                                                 | varchar   | yes  | not in original data model |
 | event_after_date         | event_after-date                                     | varchar   | yes  | factoid lists       |
