@@ -1,1 +1,1 @@
-institution where or on whose behalf a function is carried out 
+the institution where or on whose behalf a function is carried out.
