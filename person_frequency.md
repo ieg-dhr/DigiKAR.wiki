@@ -1,1 +1,1 @@
- (veraltet - nicht ins finale Modell)
+In the first phase of data consolidation in 2022 and 2023, person frequency was used to identify how frequent persons were across all analytical lenses. Persons with high frequency were potentially relevant for a more focused data visualisation of their biographies. At the same time, names that occurred only once had to be checked carefully to ensure they weren't mere variants of other names.
