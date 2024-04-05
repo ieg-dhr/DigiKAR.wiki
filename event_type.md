@@ -1,1 +1,1 @@
-details
+specification of event type according to our project ontologies 
