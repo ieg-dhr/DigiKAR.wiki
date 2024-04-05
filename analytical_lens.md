@@ -1,0 +1,1 @@
+The "analytical lens" is a project-defined focus and reflects the primary groups of data collected for the project.  
