@@ -46,14 +46,14 @@ The following table describes the harmonized schema for all analytical lenses. I
 | place_google_longitude   | place_google_longitude                               | varchar   | no   | factoid lists       |
 | place_name               | place_name                                           | varchar   | yes  | factoid lists, places list |
 | place_name_geonames      | geonames_address                                     | varchar   | yes  | places list         |
-| place_name_old           | place_name_old                                       | varchar   | no   | factoid lists       |
-| place_name_variant_1     | variant_1 (merge all variants into one column)       | varchar   | yes  | factoid lists       |
-| place_name_variant_2     | variant_2 (merge all variants into one column)       | varchar   | yes  | factoid lists       |
-| place_name_variant_3     | variant_3 (merge all variants into one column)       | varchar   | yes  | factoid lists       |
-| place_region_1           | region_1                                             | varchar   | no   | factoid lists       |
-| place_region_2           | region_2                                             | varchar   | no   | factoid lists       |
-| place_source             | place_source, source                                | varchar   | yes  | factoid lists       |
-| place_suffix             | suffix                                               | varchar   | no   | factoid lists       |
-| place_type               | Gebiet Territorium                                   | varchar   | yes  | factoid lists       |
-| related_persons          | related_persons                                      | varchar? list? | yes  | places list         |
+| place_name_old           | place_name_old                                       | varchar   | no   | places list       |
+| place_name_variant_1     | variant_1 (merge all variants into one column)       | varchar   | yes  | places list      |
+| place_name_variant_2     | variant_2 (merge all variants into one column)       | varchar   | yes  | places list      |
+| place_name_variant_3     | variant_3 (merge all variants into one column)       | varchar   | yes  | places list      |
+| place_region_1           | region_1                                             | varchar   | no   | places list      |
+| place_region_2           | region_2                                             | varchar   | no   | places list       |
+| place_source             | place_source, source                                | varchar   | yes  | places list       |
+| place_suffix             | suffix                                               | varchar   | no   | places list       |
+| place_type               | Gebiet Territorium                                   | varchar   | yes  | places list      |
+| related_persons          | related_persons                                      | varchar? list? | yes  | factoid list         |
 
