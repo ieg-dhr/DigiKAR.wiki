@@ -1,1 +1,1 @@
-details
+used as specific end date
