@@ -1,0 +1,1 @@
+editorial comment concerning the data collection and data decisions in DigiKAR, here relating to the place name collected in the separate places list.
