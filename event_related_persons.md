@@ -1,0 +1,1 @@
+related persons linked with the event, e.g. spouses, academic supervisors or religious superiors
