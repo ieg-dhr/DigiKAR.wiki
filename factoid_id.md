@@ -1,1 +1,1 @@
-details
+nternal project ID, containing an abbrevated source name and consecutive numbers
