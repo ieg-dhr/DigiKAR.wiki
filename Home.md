@@ -30,20 +30,20 @@ The following table describes the harmonized schema for all analytical lenses. I
 | latitude                 | (geonames/google)_latitude(s)                        | real      | yes  | places list         |
 | longitude                | (geonames/google)_longitude(s)                       | real      | yes  | places list         |
 | person_alternative_names | alternative_names                                    | varchar   | yes  | factoid lists       |
-| person_editorial_comment | editorial_comment                                    | varchar   | no   | factoid lists       |
+| person_editorial_comment | editorial_comment                                    | varchar   | no   | places list        |
 | person_function          | pers_func                                            | varchar   | yes  | factoid lists       |
 | person_id                | pers_id, pers_id_fs, pers_id_mb                     | varchar   | yes  | factoid lists, person names list |
 | person_name              | pers_name                                            | varchar   | yes  | factoid lists, person names list |
 | person_title             | pers_title                                           | varchar   | yes  | factoid lists       |
-| place_community          | community                                            | varchar   | no   | factoid lists       |
-| place_continent          | continent                                            | varchar   | no   | factoid lists       |
-| place_editorial_comment  | place_editorial_comment                             | varchar   | no   | factoid lists       |
-| place_geonames_id        | place_geonames_id                                    | varchar   | yes  | factoid lists       |
-| place_geonames_latitude  | place_geonames_latitude                              | varchar   | yes  | factoid lists       |
-| place_geonames_longitude | place_geonames_longitude                             | varchar   | yes  | factoid lists       |
-| place_google_address     | place_google_address                                 | varchar   | no   | factoid lists       |
-| place_google_latitude    | place_google_latitude                                | varchar   | no   | factoid lists       |
-| place_google_longitude   | place_google_longitude                               | varchar   | no   | factoid lists       |
+| place_community          | community                                            | varchar   | no   |  places list        |
+| place_continent          | continent                                            | varchar   | no   |  places list       |
+| place_editorial_comment  | place_editorial_comment                             | varchar   | no   |  places list        |
+| place_geonames_id        | place_geonames_id                                    | varchar   | yes  |  places list       |
+| place_geonames_latitude  | place_geonames_latitude                              | varchar   | yes  |  places list       |
+| place_geonames_longitude | place_geonames_longitude                             | varchar   | yes  |  places list        |
+| place_google_address     | place_google_address                                 | varchar   | no   |  places list        |
+| place_google_latitude    | place_google_latitude                                | varchar   | no   |  places list       |
+| place_google_longitude   | place_google_longitude                               | varchar   | no   |  places list       |
 | place_name               | place_name                                           | varchar   | yes  | factoid lists, places list |
 | place_name_geonames      | geonames_address                                     | varchar   | yes  | places list         |
 | place_name_old           | place_name_old                                       | varchar   | no   | places list       |
