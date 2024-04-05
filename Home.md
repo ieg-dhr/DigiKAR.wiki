@@ -1,7 +1,8 @@
 **Welcome to the DigiKAR AP3 data structure wiki!** 
 
-This wiki explains the data columns used to collect and enrich biographical data from early modern Mainz.
-The entries are found in three different types of tables used in AP3:
+This wiki explains the data columns used to collect and enrich biographical data from early modern Mainz. Use the collapsible PAGES menu on the right to browse entries alphabetically, or use the SEARCH BOX under PAGES.
+
+The data columns are found in three different types of tables used in AP3:
 
 1) The event-focused factoid lists contain information on who did what, when and where.
 2) The separate person names list disambiguates people mentioned in the factoids and assigns an ID to each person.
