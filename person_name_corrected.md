@@ -1,1 +1,3 @@
-# This column was used by Florian to make some minor changes to person names, e.g. to avoid additional first names in brackets etc. In most cases, however, the person_name as an already normalised name used during data collection and the corrected person name should be identical!
+Florian used this column to make minor changes to person names, e.g., to avoid additional first names in brackets, etc. In most cases, however, the person_name is an already normalised name used during data collection, and the corrected person name should be identical!
+
+IMPORTANT: check again if this causes any issues when consolidating the data frames. This should not be the case, because we use the IDs for merging.
