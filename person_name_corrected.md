@@ -1,0 +1,1 @@
+# This column was used by Florian to make some minor changes to person names, e.g. to avoid additional first names in brackets etc. In most cases, however, the person_name as an already normalised name used during data collection and the corrected person name should be identical!
