@@ -39,7 +39,6 @@ The following table describes the harmonized schema for all analytical lenses. I
 | place_geonames_longitude | place_geonames_longitude                             | varchar   | yes  |  places list        |
 | place_name               | place_name                                           | varchar   | yes  | factoid lists, places list |
 | place_name_variants     | merge place_name_old, variant 1, 2 and 3 into one column       | varchar   | yes  | places list      |
-| place_source             | place_source, source                                | varchar   | yes  | places list       |
 | place_type               | Gebiet Territorium                                   | varchar   | yes  | places list      |
 | related_persons          | rel_pers                                      | varchar? list? | yes  | factoid list         |
 
@@ -57,6 +56,7 @@ The following table describes the harmonized schema for all analytical lenses. I
 | place_google_longitude   | place_google_longitude                               | varchar   | no   |  places list       |
 | place_region_1           | region_1                                             | varchar   | yes   | places list      |
 | place_region_2           | region_2                                             | varchar   | yes  | places list       |
+| place_source             | place_source, source                                | varchar   | yes  | places list       |
 | place_suffix             | suffix                                               | varchar   | yes  | places list       |
 
 
