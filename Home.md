@@ -41,7 +41,7 @@ The following table describes the harmonized schema for all analytical lenses. I
 | place_name_variants     | merge place_name_old, variant 1, 2 and 3 into one column       | varchar   | yes  | places list      |
 | place_source             | place_source, source                                | varchar   | yes  | places list       |
 | place_type               | Gebiet Territorium                                   | varchar   | yes  | places list      |
-| related_persons          | related_persons                                      | varchar? list? | yes  | factoid list         |
+| related_persons          | rel_pers                                      | varchar? list? | yes  | factoid list         |
 
 **Information not included in final data export for visualisation:**
 
