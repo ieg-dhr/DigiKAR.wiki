@@ -1,1 +1,1 @@
-details
+This is an editorial comment concerning the data collection and data decisions in DigiKAR, here explicitly in relation to the person data collected in the person names list.                                  
