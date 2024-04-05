@@ -1,0 +1,1 @@
+Editorial comments in the factoid list relate to problems in representing the related event in the data table and mainly contain information on modelling decisions or open questions relating to an individual event.
