@@ -48,6 +48,7 @@ The following table describes the harmonized schema for all analytical lenses. I
 | New Column Name          | Former Column Name                                      | Data Type | Null | File Origin         |
 | ------------------------ | ---------------------------------------------------- | --------- | ---- | ------------------- |
 | person_editorial_comment | editorial_comment                                    | varchar   | yes   | places list        |
+| person_frequency | freq                                    | varchar   | yes   | places list        |
 | place_geonames_address      | geonames_address                                     | varchar   | yes  | places list         |
 | place_community          | community                                            | varchar   | yes   |  places list        |
 | place_continent          | continent                                            | varchar   | yes  |  places list       |
