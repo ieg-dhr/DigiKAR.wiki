@@ -14,34 +14,33 @@ The following table describes the harmonized schema for all analytical lenses. I
 
 | New Column Name          | Former Column Name                                      | Data Type | Null | File Origin         |
 | ------------------------ | ---------------------------------------------------- | --------- | ---- | ------------------- |
-| analytical_lens          | none                                                 | varchar   | yes  | not in original data model |
-| event_after_date         | event_after-date                                     | varchar   | yes  | factoid lists       |
-| event_before_date        | event_before-date                                    | varchar   | yes  | factoid lists       |
-| event_date        | event_date                                    | varchar   | yes  | factoid lists       |
-| event_editorial_comment  | comment                                    | varchar   | yes  | factoid lists       |
-| event_end                | event_end                                            | varchar   | yes  | factoid lists       |
-| event_historiographical_comment | info_dump                  | varchar   | yes  | factoid lists       |
-| event_id               | factoid_id                                           | varchar  | no  | factoid lists       |
-| event_related_persons          | rel_pers                                      | varchar? list? | yes  | factoid list         |
-| event_source             | source                                | varchar   | yes  | factoid lists       |
-| event_source_criticism   | additional_info                                     | varchar   | yes  | factoid lists       |
-| event_source_quotations  | source_quotations                                   | varchar   | yes  | factoid lists       |
-| event_start              | event_start                                          | varchar   | yes  | factoid lists       |
-| event_type               | event_type                                           | varchar   | no   | factoid lists       |
-| event_value              | none                                                 | varchar   | yes  | added from separate dictionary |
-| institution_name         | inst_name                                            | varchar   | yes  | factoid lists       |
-| person_alternative_names | alternative_names                                    | varchar   | yes  | factoid lists       |
-| person_function          | pers_func                                            | varchar   | yes  | factoid lists       |
-| person_id                | pers_id, pers_id_fs, pers_id_mb                     | varchar   | no  | factoid lists, person names list |
-| person_name              | pers_name                                            | varchar   | no  | factoid lists, person names list |
-| person_title             | pers_title                                           | varchar   | yes  | factoid lists       |
-| place_geonames_id        | place_geonames_id                                    | varchar   | yes  |  places list       |
-| place_geonames_latitude                 | (geonames/google)_latitude(s)                        | real      | yes  | places list         |
-| place_geonames_longitude                | (geonames/google)_longitude(s)                       | real      | yes  | places list         |
-| place_name               | place_name                                           | varchar   | yes  | factoid lists, places list |
-| place_name_variants     | merge place_name_old, variant 1, 2 and 3 into one column       | varchar   | yes  | places list      |
-| place_type               | Gebiet Territorium                                   | varchar   | yes  | places list      |
-
+| [analytical_lens](https://github.com/ieg-dhr/DigiKAR/wiki/analytical_lens)          | none                                                 | varchar   | yes  | not in original data model |
+| [event_after_date](https://github.com/ieg-dhr/DigiKAR/wiki/event_after-date)         | event_after-date                                     | varchar   | yes  | factoid lists       |
+| [event_before_date](https://github.com/ieg-dhr/DigiKAR/wiki/event_before-date)        | event_before-date                                    | varchar   | yes  | factoid lists       |
+| [event_date](https://github.com/ieg-dhr/DigiKAR/wiki/event_date)        | event_date                                    | varchar   | yes  | factoid lists       |
+| [event_editorial_comment](https://github.com/ieg-dhr/DigiKAR/wiki/comment)  | comment                                    | varchar   | yes  | factoid lists       |
+| [event_end](https://github.com/ieg-dhr/DigiKAR/wiki/event_end)                | event_end                                            | varchar   | yes  | factoid lists       |
+| [event_historiographical_comment](https://github.com/ieg-dhr/DigiKAR/wiki/event_historiographical_comment) | info_dump                  | varchar   | yes  | factoid lists       |
+| [event_id](https://github.com/ieg-dhr/DigiKAR/wiki/factoid_id)               | factoid_id                                           | varchar  | no  | factoid lists       |
+| [event_related_persons](https://github.com/ieg-dhr/DigiKAR/wiki/rel_pers)          | rel_pers                                      | varchar? list? | yes  | factoid list         |
+| [event_source](https://github.com/ieg-dhr/DigiKAR/wiki/source)             | source                                | varchar   | yes  | factoid lists       |
+| [event_source_criticism](https://github.com/ieg-dhr/DigiKAR/wiki/additional_info)   | additional_info                                     | varchar   | yes  | factoid lists       |
+| [event_source_quotations](https://github.com/ieg-dhr/DigiKAR/wiki/source_quotations)  | source_quotations                                   | varchar   | yes  | factoid lists       |
+| [event_start](https://github.com/ieg-dhr/DigiKAR/wiki/event_start)              | event_start                                          | varchar   | yes  | factoid lists       |
+| [event_type](https://github.com/ieg-dhr/DigiKAR/wiki/event_type)               | event_type                                           | varchar   | no   | factoid lists       |
+| [event_value](https://github.com/ieg-dhr/DigiKAR/wiki/event_value)              | none                                                 | varchar   | yes  | added from separate dictionary |
+| [institution_name](https://github.com/ieg-dhr/DigiKAR/wiki/inst_name)         | inst_name                                            | varchar   | yes  | factoid lists       |
+| [person_alternative_names](https://github.com/ieg-dhr/DigiKAR/wiki/alternative_names) | alternative_names                                    | varchar   | yes  | factoid lists       |
+| [person_function](https://github.com/ieg-dhr/DigiKAR/wiki/pers_func)          | pers_func                                            | varchar   | yes  | factoid lists       |
+| [person_id](https://github.com/ieg-dhr/DigiKAR/wiki/pers_id)                | pers_id, pers_id_fs, pers_id_mb                     | varchar   | no  | factoid lists, person names list |
+| [person_name](https://github.com/ieg-dhr/DigiKAR/wiki/pers_name)              | pers_name                                            | varchar   | no  | factoid lists, person names list |
+| [person_title](https://github.com/ieg-dhr/DigiKAR/wiki/pers_title)             | pers_title                                           | varchar   | yes  | factoid lists       |
+| [place_geonames_id](https://github.com/ieg-dhr/DigiKAR/wiki/place_geonames_id)        | place_geonames_id                                    | varchar   | yes  |  places list       |
+| [place_geonames_latitude](https://github.com/ieg-dhr/DigiKAR/wiki/geonames_google_latitude)                 | (geonames/google)_latitude(s)                        | real      | yes  | places list         |
+| [place_geonames_longitude](https://github.com/ieg-dhr/DigiKAR/wiki/geonames_google_longitude)                | (geonames/google)_longitude(s)                       | real      | yes  | places list         |
+| [place_name](https://github.com/ieg-dhr/DigiKAR/wiki/place_name)               | place_name                                           | varchar   | yes  | factoid lists, places list |
+| [place_name_variants](https://github.com/ieg-dhr/DigiKAR/wiki/merge_place_name_old)     | merge place_name_old, variant 1, 2 and 3 into one column       | varchar   | yes  | places list      |
+| [place_type](https://github.com/ieg-dhr/DigiKAR/wiki/Gebiet_Territorium)               | Gebiet Territorium                                   | varchar   | yes  | places list      |
 
 **Information not included in final data export for visualisation:**
 
