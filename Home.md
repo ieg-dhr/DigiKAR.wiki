@@ -15,8 +15,8 @@ The following table describes the harmonized schema for all analytical lenses. I
 | New Column Name          | Former Column Name                                      | Data Type | Null | File Origin         |
 | ------------------------ | ---------------------------------------------------- | --------- | ---- | ------------------- |
 | [analytical_lens](https://github.com/ieg-dhr/DigiKAR/wiki/analytical_lens)          | none                                                 | varchar   | yes  | not in original data model |
-| [event_after_date](https://github.com/ieg-dhr/DigiKAR/wiki/event_after-date)         | event_after-date                                     | varchar   | yes  | factoid lists       |
-| [event_before_date](https://github.com/ieg-dhr/DigiKAR/wiki/event_before-date)        | event_before-date                                    | varchar   | yes  | factoid lists       |
+| [event_after_date](https://github.com/ieg-dhr/DigiKAR/wiki/event_after_date)         | event_after-date                                     | varchar   | yes  | factoid lists       |
+| [event_before_date](https://github.com/ieg-dhr/DigiKAR/wiki/event_before_date)        | event_before-date                                    | varchar   | yes  | factoid lists       |
 | [event_date](https://github.com/ieg-dhr/DigiKAR/wiki/event_date)        | event_date                                    | varchar   | yes  | factoid lists       |
 | [event_editorial_comment](https://github.com/ieg-dhr/DigiKAR/wiki/comment)  | comment                                    | varchar   | yes  | factoid lists       |
 | [event_end](https://github.com/ieg-dhr/DigiKAR/wiki/event_end)                | event_end                                            | varchar   | yes  | factoid lists       |
