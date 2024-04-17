@@ -1,0 +1,1 @@
+flexible, research-dependent categorisation of events to foster a user-friendly visualisation
