@@ -1,0 +1,1 @@
+direct quotations / original vocabulary found in the event source, especially intended to clarify modelling decisions relating to functions and titles
