@@ -17,6 +17,7 @@ The following table describes the harmonized schema for all analytical lenses. I
 | analytical_lens          | none                                                 | varchar   | yes  | not in original data model |
 | event_after_date         | event_after-date                                     | varchar   | yes  | factoid lists       |
 | event_before_date        | event_before-date                                    | varchar   | yes  | factoid lists       |
+| event_date        | event_date                                    | varchar   | yes  | factoid lists       |
 | event_editorial_comment  | comment                                    | varchar   | yes  | factoid lists       |
 | event_end                | event_end                                            | varchar   | yes  | factoid lists       |
 | event_historiographical_comment | info_dump                  | varchar   | yes  | factoid lists       |
