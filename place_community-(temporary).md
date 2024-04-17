@@ -1,0 +1,1 @@
+indication in which administrative region, parish etc. a place is located, "community" was chosen as a neutral, high-level term for the different types of spatial relations recorded here
