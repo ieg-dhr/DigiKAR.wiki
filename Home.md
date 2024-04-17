@@ -20,26 +20,27 @@ The following table describes the harmonized schema for all analytical lenses. I
 | event_editorial_comment  | comment                                    | varchar   | yes  | factoid lists       |
 | event_end                | event_end                                            | varchar   | yes  | factoid lists       |
 | event_historiographical_comment | info_dump                  | varchar   | yes  | factoid lists       |
+| event_id               | factoid_id                                           | varchar  | no  | factoid lists       |
+| event_related_persons          | rel_pers                                      | varchar? list? | yes  | factoid list         |
 | event_source             | source                                | varchar   | yes  | factoid lists       |
 | event_source_criticism   | additional_info                                     | varchar   | yes  | factoid lists       |
 | event_source_quotations  | source_quotations                                   | varchar   | yes  | factoid lists       |
 | event_start              | event_start                                          | varchar   | yes  | factoid lists       |
 | event_type               | event_type                                           | varchar   | no   | factoid lists       |
 | event_value              | none                                                 | varchar   | yes  | added from separate dictionary |
-| event_id               | factoid_id                                           | varchar  | no  | factoid lists       |
 | institution_name         | inst_name                                            | varchar   | yes  | factoid lists       |
-| place_geonames_latitude                 | (geonames/google)_latitude(s)                        | real      | yes  | places list         |
-| place_geonames_longitude                | (geonames/google)_longitude(s)                       | real      | yes  | places list         |
 | person_alternative_names | alternative_names                                    | varchar   | yes  | factoid lists       |
 | person_function          | pers_func                                            | varchar   | yes  | factoid lists       |
 | person_id                | pers_id, pers_id_fs, pers_id_mb                     | varchar   | no  | factoid lists, person names list |
 | person_name              | pers_name                                            | varchar   | no  | factoid lists, person names list |
 | person_title             | pers_title                                           | varchar   | yes  | factoid lists       |
 | place_geonames_id        | place_geonames_id                                    | varchar   | yes  |  places list       |
+| place_geonames_latitude                 | (geonames/google)_latitude(s)                        | real      | yes  | places list         |
+| place_geonames_longitude                | (geonames/google)_longitude(s)                       | real      | yes  | places list         |
 | place_name               | place_name                                           | varchar   | yes  | factoid lists, places list |
 | place_name_variants     | merge place_name_old, variant 1, 2 and 3 into one column       | varchar   | yes  | places list      |
 | place_type               | Gebiet Territorium                                   | varchar   | yes  | places list      |
-| event_related_persons          | rel_pers                                      | varchar? list? | yes  | factoid list         |
+
 
 **Information not included in final data export for visualisation:**
 
