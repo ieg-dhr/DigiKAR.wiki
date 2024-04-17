@@ -1,0 +1,1 @@
+bibliographic information on the event source, several sources can be named
