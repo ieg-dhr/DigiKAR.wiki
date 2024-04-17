@@ -1,1 +1,0 @@
-Final person IDs assigned to persons by Florian Stabel in the separate person names list after extensive name disambiguations.
